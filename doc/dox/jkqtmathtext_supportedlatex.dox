@@ -332,9 +332,12 @@
       - <code>$\\overbrace{x+x+...+x}{k\\ \\mathrm{times}}$</code> \image html jkqtmathtext/MTFMoverbrace.png
       - <code>$\\underbracket{x+x+...+x}{k\\ \\mathrm{times}}$</code> \image html jkqtmathtext/MTFMunderbracket.png
       - <code>$\\overbracket{x+x+...+x}{k\\ \\mathrm{times}}$</code> \image html jkqtmathtext/MTFMoverbracket.png
-      - <code>$\\overset{main}{over}$</code> \image html jkqtmathtext/MTFMoverset.png
-      - <code>$\\underset{main}{under}$</code> \image html jkqtmathtext/MTFMunderset.png
+      - <code>$\\overset{over}{main}$</code> \image html jkqtmathtext/MTFMoverset.png
+      - <code>$\\underset{under}{main}$</code> \image html jkqtmathtext/MTFMunderset.png
     .
+
+    Formulas written for the earlier base-first syntax of <code>\\overset</code> and
+    <code>\\underset</code> should swap the two arguments.
 
     \subsection JKQTMathTextSuppoertedLaTeXFrac Fraction Type Instructions
     Several fraction-typed LaTeX instructions are supported:
