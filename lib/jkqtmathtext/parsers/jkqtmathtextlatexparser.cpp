@@ -1217,7 +1217,12 @@ JKQTMathTextNode* JKQTMathTextLatexParser::parseInstruction(bool *_foundError, b
             JKQTMathTextNode* n1=parseLatexString(true);
             JKQTMathTextNode* n2=nullptr;
             if (getToken()==MTTopenbrace) n2=parseLatexString(true);
-            if (n1 && n2) child=new JKQTMathTextFracNode(parentMathText, n1, n2, JKQTMathTextFracNode::InstructionName2FracType(currentInstructionName));
+            if (n1 && n2) {
+                const auto mode=JKQTMathTextFracNode::InstructionName2FracType(currentInstructionName);
+                // LaTeX takes the annotation first, while the node takes the base first.
+                if (mode==JKQTMathTextFracNode::MTFMoverset || mode==JKQTMathTextFracNode::MTFMunderset) qSwap(n1, n2);
+                child=new JKQTMathTextFracNode(parentMathText, n1, n2, mode);
+            }
             else addToErrorList(tr("error @ ch. %1: expected two arguments in '{' braces after '%2' command").arg(currentTokenID).arg(currentInstructionName));
 
         } else {
