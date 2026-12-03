@@ -344,7 +344,7 @@ double JKQTMathTextFracNode::draw(QPainter& painter, double x, double y, JKQTMat
         const double ybrace=y+descent1+braceseparation+braceheight/2.0;
         const double ybot=y+descent1+2.0*braceseparation+braceheight+ascent2;
         {
-            const QPainterPath path=JKQTMathTextMakeHBracePath(x+xwidth/2.0+(size1.width)/2.0, ybrace, maxWidth, braceheight, p.width());
+            const QPainterPath path=JKQTMathTextMakeHBracePath(x+xwidth/2.0+maxWidth/2.0, ybrace, size1.width, braceheight, p.width());
             QPen plocal=p;
             plocal.setWidthF(0.0001);
             painter.fillPath(path, QBrush(ev1.color));
@@ -379,9 +379,9 @@ double JKQTMathTextFracNode::draw(QPainter& painter, double x, double y, JKQTMat
         const double ytop=y-ascent1-2.0*braceseparation-braceheight-descent2;
         {
             painter.save(); auto __finalpaintinner=JKQTPFinally([&painter]() {painter.restore();});
-            painter.translate(x+xwidth/2.0+(size1.width)/2.0, ybrace);
+            painter.translate(x+xwidth/2.0+maxWidth/2.0, ybrace);
             painter.rotate(180);
-            const QPainterPath path=JKQTMathTextMakeHBracePath(0,0, maxWidth, braceheight, p.widthF());
+            const QPainterPath path=JKQTMathTextMakeHBracePath(0,0, size1.width, braceheight, p.widthF());
             QPen plocal=p;
             plocal.setWidthF(0.0001);
             painter.fillPath(path, QBrush(ev1.color));
