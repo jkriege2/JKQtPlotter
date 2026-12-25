@@ -644,22 +644,22 @@ void JKQTPMathParser::addStandardVariables(){
     addVariableDouble("log10e", M_LOG10E);
     addVariableDouble("ln2", M_LN2);
     addVariableDouble("ln10", M_LN10);
-    addVariableDouble("h", 6.6260689633E-34);
-    addVariableDouble("hbar", 1.05457162853E-34);
-    addVariableDouble("epsilon0", 8.854187817E-12);
-    addVariableDouble("mu0", 12.566370614E-7);
+    addVariableDouble("h", 6.62607015E-34);
+    addVariableDouble("hbar", 1.054571817E-34);
+    addVariableDouble("epsilon0", 8.8541878188E-12);
+    addVariableDouble("mu0", 12.5663706127E-7);
     addVariableDouble("c", 299792458);
-    addVariableDouble("ce", 1.60217648740E-19);
-    addVariableDouble("muB", 927.40091523E-26);
-    addVariableDouble("muB_eV", 5.788381755579E-5);
-    addVariableDouble("muN", 5.0507832413E-27);
-    addVariableDouble("muN_eV", 3.152451232645E-8);
-    addVariableDouble("me", 9.1093821545E-31);
-    addVariableDouble("mp", 1.67262163783E-27);
-    addVariableDouble("mn", 1.67492721184E-27);
-    addVariableDouble("NA", 6.0221417930E23);
-    addVariableDouble("kB", 1.380650424E-23);
-    addVariableDouble("kB_eV", 8.61734315E-5);
+    addVariableDouble("ce", 1.602176634E-19);
+    addVariableDouble("muB", 927.40100657E-26);
+    addVariableDouble("muB_eV", 5.7883817982E-5);
+    addVariableDouble("muN", 5.0507837393E-27);
+    addVariableDouble("muN_eV", 3.15245125417E-8);
+    addVariableDouble("me", 9.1093837139E-31);
+    addVariableDouble("mp", 1.67262192595E-27);
+    addVariableDouble("mn", 1.67492750056E-27);
+    addVariableDouble("NA", 6.02214076E23);
+    addVariableDouble("kB", 1.380649E-23);
+    addVariableDouble("kB_eV", 8.617333262E-5);
 }
 
 void JKQTPMathParser::addStandardFunctions(){
